@@ -28,16 +28,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/qingli.flowus.cn.ico",
     "slug": "qingli-flowus-cn",
     "status": "down",
-    "uptime": "75.12%",
+    "uptime": "75.10%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "43.73%",
+    "uptimeYear": "43.67%",
     "time": 1658,
     "timeDay": 2721,
     "timeWeek": 1687,
     "timeMonth": 1361,
-    "timeYear": 1556,
+    "timeYear": 1555,
     "dailyMinutesDown": {
       "2025-12-31": 32,
       "2026-01-05": 24,
@@ -64,7 +64,8 @@
       "2026-05-18": 213,
       "2026-05-23": 154,
       "2026-05-26": 64,
-      "2026-12-29": 1243,
+      "2026-12-30": 100,
+      "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -276,16 +277,16 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://github.com/favicon.ico",
     "slug": "hacker-news",
-    "status": "down",
+    "status": "up",
     "uptime": "99.56%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "91.85%",
-    "uptimeYear": "97.22%",
-    "time": 320,
-    "timeDay": 217,
-    "timeWeek": 275,
-    "timeMonth": 258,
+    "uptimeDay": "79.33%",
+    "uptimeWeek": "97.05%",
+    "uptimeMonth": "91.17%",
+    "uptimeYear": "97.16%",
+    "time": 319,
+    "timeDay": 220,
+    "timeWeek": 269,
+    "timeMonth": 257,
     "timeYear": 267,
     "dailyMinutesDown": {
       "2026-08-10": 212,
@@ -337,7 +338,8 @@
       "2026-12-18": 491,
       "2026-12-21": 21,
       "2026-12-22": 394,
-      "2026-12-29": 0
+      "2026-12-30": 100,
+      "2026-12-29": 197
     }
   },
   {
@@ -373,7 +375,7 @@
     "timeDay": 2342,
     "timeWeek": 2900,
     "timeMonth": 2338,
-    "timeYear": 2460,
+    "timeYear": 2459,
     "dailyMinutesDown": {}
   },
   {
@@ -391,7 +393,7 @@
     "timeDay": 293,
     "timeWeek": 425,
     "timeMonth": 417,
-    "timeYear": 534,
+    "timeYear": 533,
     "dailyMinutesDown": {}
   },
   {
@@ -409,7 +411,7 @@
     "timeDay": 405,
     "timeWeek": 201,
     "timeMonth": 264,
-    "timeYear": 183,
+    "timeYear": 184,
     "dailyMinutesDown": {}
   }
 ]
